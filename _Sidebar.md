@@ -4,4 +4,4 @@
   * Planning
     * [[HistoryOfTheIdea]]
     * [[CoreConcepts]]
-    * [[DocumentMathematics]]
+    * [[DocumentMath|DocumentMathematics]]
