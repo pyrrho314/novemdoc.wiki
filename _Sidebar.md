@@ -1,4 +1,7 @@
 * [[Home]]
-  * [[DevOps]]
+  * DevOps
     * [[MongoDocker]]
-  * [[Planning]]
+  * Planning
+    * [[HistoryOfTheIdea]]
+    * [[CoreConcepts]]
+    * [[DocumentMathematics]]
