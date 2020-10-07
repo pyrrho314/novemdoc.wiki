@@ -1,3 +1,8 @@
+## Overview
+
+The repo contains a docker-compose file that will start MongoDB and Mongo Express (web admin ui). This is the instructions on getting it started.
+
+
 **NOTE**: Dependencies:
 * Node 14.7+
 * docker-compose (and therefore docker)
@@ -5,7 +10,7 @@
 ### Details
 
 * [ ] pull novemdoc repo 
-* [ ] git checkout **es_modules** 
+* [ ] git checkout **development** or appropriate branch.
   * this is the actual current branch, not quite ready to put back into development
 * [ ] git checkout -b nameYouChooseBranch 
 * [ ] start mongo
