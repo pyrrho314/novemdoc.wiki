@@ -30,5 +30,5 @@ This is the basic origin of wanting to make this class.
      notations and dotkey addresses in the _ndoc area of documents and subdocuments. Note this ability is equivalent to the ability to
      split up and orchestrate processing work.
 
-Let me conclude for now by saying when I was using these structures, I could not put ALL data in them, I dealt with operations involving multiple large 250GB image data. In these cases these structures are still used, for at least the metadata needed by the control system, with URLs and references to the datasources for larger data sets. These documents are therefore in general the top level structure, with some being links to further data resources.
+Let me conclude for now by saying when I was first using these structures, I could not put ALL data in them, I dealt with operations involving multiple large 250GB image data. This should still be the way they are thought of. In these cases these structures are still used, for at least the metadata needed by the control system, with URLs and references to the datasources for larger data sets. These documents are therefore in general the top level structure, with some being links to further data resources.
 
