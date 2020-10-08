@@ -14,16 +14,18 @@
   * Caller asks for subdocument by key
   * Document is returned, `fromLocationKey` is saved in subdocument for re-composition, use default doctype if none set (`docFragment`(?))
   * delete source option: remove decomposed object
-  * copy data option: do deep copy (safest default) or pass internal object.  Note, in this case, recomposition is not needed, but the 
-    caller needs to make sure there are no race conditions that might corrupt the subdocument (which might be being accessed by multiple
-    components in unknown order
+  * copy data option: do deep copy (safest default) or return "internal" object from within the high level document.  
+    Note, in this case, recomposition is not needed, the caller will be working on the high level documents sub-structure in-place. 
+    Therefore, in this case the caller must be careful, since other routines might have asked for the same subdocument. Again, ordering
+    in the execution of routines is not known to routines themselves. Any cooperative schema using shared data needs to be 
+    respected throughout all steps running simultaneously.
 * NovemDoc will help with recomposition
   * Using `fromKey` parts can be recomposed.
 * Purpose:
   * Document decomposition allows sending parts of the document to different processes, i.e. a document describing a large computer system
     to be audited can be broken into parts so different routines can check different aspects of the system being described, some being
     IP related, some firewall related, some might require a ping contact, or access some further data store. 
-  * Document recomposition allows putting the high level document back togethe.
+  * Document recomposition allows putting the high level document back together.
   * **Note**: Decomposing a document for work like this is 100% equivalent to job scheduling. That is, decomposing the high level document
     is an orchestration task. "Sub documents" can be reduced in-process, but also sent to distributed services for processing. The
     reduction routines recieving subdocuments don't require access to the high level document.
