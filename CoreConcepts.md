@@ -32,8 +32,11 @@
     high level document schema.
 
 ## Document Transformation
-* Basic translation from one schema to another with NovemDoc conceptually involves key maps.
-* Key map is a shallow hash where keys are the key in source document, and the value are keys in the target document.
+* Basic translation from one schema to another with NovemDoc conceptually involves "key maps".
+* A key map is a shallow hash where keys are the dot notation key to a piece of data in the source document, and the values
+  are dot notation keys in the target document.
+* The transformation simply runs through all keys, reads the value, puts the value. Note this is subject to ordering problems
+  if keys are not ordered (python basic dict) if there is key collision (one value points to an object the other value is within).
 * This basic transformation should be created using the recipe system.
 * Diffs can be calculated, there should probably be preperation for other types of steps that work with general keymap based transformations.
 
