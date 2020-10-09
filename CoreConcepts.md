@@ -33,7 +33,7 @@
     already, in general, and we would not nec want it to be). Ensuring decomposibility is a good design constraint to create clean
     high level document schema.
 
-## Document Transformation
+### Document Transformation
 * Basic translation from one schema to another with NovemDoc conceptually involves "key maps".
 * A key map is a shallow hash where keys are the dot notation key to a piece of data in the source document, and the values
   are dot notation keys in the target document.
@@ -42,7 +42,7 @@
 * This basic transformation should be created using the recipe system.
 * Diffs can be calculated, there should probably be preperation for other types of steps that work with general keymap based transformations.
 
-## Recipe System
+### Recipe System
 
 * The recipe system is essentially NOT a part of NovemDoc.  It USES NovemDoc as a general purpose data encapsulation, so steps
   that work on similar documents can share them, obviously, steps are inherently dependent on a particular input document type
