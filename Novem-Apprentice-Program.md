@@ -32,6 +32,14 @@ See below for the state of the program as we try to achieve the maximum or optim
 2. Pro-Bono apprentice work will only be on open source projects.
 3. Apprentice Grants may be to work on open source or private projects.
 
+#### Rough Methodology
+
+* Projects are handled with GitHub Issues and Project Kanban
+* Since work is not regular, scrum should happen sometime while working on the issue for the day, before the end. We'll use Slack or some other instant message system.
+* When you take an issue, there should be progress at least once a week, or the issue should be put back in the backlog, which should be discussed in the Slack. That means a "stand up" or "scrum" report. 
+
+
+
 ## State of the Program vs Technical Points of Registered Programs
 
 These are the points from the above IRAP Sponser Fact Sheet. Obviously there is a lot to develop, progress will be posted here.
