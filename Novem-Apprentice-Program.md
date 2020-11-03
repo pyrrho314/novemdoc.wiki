@@ -10,10 +10,24 @@ See below for the state of the program as we try to achieve the maximum or optim
 
 ### Basis
 
-* Issues are measured in hours. 
-  * (Pro-Bono Issues) The hours are like points for issues worked pro-bono by apprentices. Regardless of the time taken to 
-  implement the issue the issue is "worth" a certain number of "point hours" when used for calculations in the program.
-  * The hours are FTE hours when worked on a paid basis by apprentices. In other words, issues may take different amounts of real FTE time than the estimate, but hours will be paid on the FTE basis, not estimate..
+* Pro Bono Apprentice Requirements
+  * The apprentice is required to implement some pro-bono issues.
+  * The issues will be in a Novem open source project.
+  * An issue technically counts when it's included in a release branch.
+  * A release branch is any branch that is used in a Novem Project, or marked as an official release.
+  * Loosely the issue counts when it's PR is merged with it's root branch.
+  * The backlog does not discriminate between pro-bono issues and regular issues, the only distinction is if it's done as a contribution.
+  * The issues will be in an approved project. When taking an issue for this purpose you should talk to the repo owner to make sure 
+    the feature is desired at this time, as it's prioritization might relate to other plans. The purpose is to set up a working
+    relationship, so while unsolicited PRs are welcome, they are not part of the apprentice program. 
+  * Before issues are worked a time estimate must be added, generally limited from 2h-16h.
+  * For pro-bono issues, the hours are *points*. Regardless of the FTE time taken to implement the issue the issue is "worth" its
+    time estimate toward the contribution requirements.
+  * The minimum hour value of pro-bono issues required before paid apprentice work will be from 10-20hrs. 
+
+* Paid Apprenticing
+  * 
+
 * Types of Issues:
   * **Software Development**: Programming issues such as enhancements, bug fixing, and new features.
   * **Cloud IT**: DevOps or other administrative tasks for system automation, maintanance, CICD pipelines, process orchestration
