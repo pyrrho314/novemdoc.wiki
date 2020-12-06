@@ -1,5 +1,6 @@
 ## Key Concepts Of NovemDoc
-<img src="https://github.com/pyrrho314/novemdoc/blob/development/docs/NovemDocBasic.png" width="50%"> 
+<img float="right" src="https://github.com/pyrrho314/novemdoc/blob/development/docs/NovemDocBasic.png" width="50%"> 
+
 ### Data and MetaData
 
 * The "document" is a nested dictionary managed by NovemDoc, it's `dict` or `data`.
