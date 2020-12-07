@@ -4,11 +4,13 @@ The idea of document math is simply that there is a narrow list of primitive tra
 
 Interesting questions about this structure would be, what is its dimensionality?  Take this structure.
 
-```{
-x: 7,
-y: 15,
-z: 4
-}```
+```
+{
+  x: 7,
+  y: 15,
+  z: 4
+}
+```
 
 This is a three dimensional point. If the values were intervals or variables, it would be some 1, 2, or 3 dimensional shape. For documents they are always set to values, that is, the leaf nodes are scalers, so they are points in some space. The space available in the structure above is one dimension for every stored value.
 
@@ -22,7 +24,8 @@ But what about this?
   },
   b: 100,
   c: 500
-}```
+}
+```
 
 Since `a` in an object that is two dimensional, what's the dimension involved there? Are those fractal dimensions.  Is `a`'s one dimension shared, so m and n have .5 dimensionality? I don't know fractal mathematics well enough but it seems like a fractal point.
 
